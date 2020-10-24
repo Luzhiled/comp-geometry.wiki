@@ -5,6 +5,14 @@
 ## AOJ course
 - [ ] [CGL](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/all)
 
+- [x] [topic 1](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/1)
+- [x] [topic 2](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/2)
+- [x] [topic 3](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/3)
+- [ ] [topic 4](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/4)
+- [x] [topic 5](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/5)
+- [ ] [topic 6](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/6)
+- [ ] [topic 7](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7)
+
 ## AOJ-ICPC
 
 ### 350
