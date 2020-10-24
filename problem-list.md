@@ -9,9 +9,22 @@
   - [x] [topic 2](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/2)
   - [x] [topic 3](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/3)
   - [ ] [topic 4](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/4)
+    - [x] [4_A](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/4/CGL_4_A)
+    - [ ] [4_B](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/4/CGL_4_B)
+    - [x] [4_C](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/4/CGL_4_C)
   - [x] [topic 5](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/5)
   - [ ] [topic 6](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/6)
+    - [ ] [6_A](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/6/CGL_6_A)
   - [ ] [topic 7](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7)
+    - [ ] [7_A](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_A)
+    - [ ] [7_B](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_B)
+    - [ ] [7_C](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_C)
+    - [ ] [7_D](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_D)
+    - [ ] [7_E](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_E)
+    - [ ] [7_F](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_F)
+    - [ ] [7_G](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_G)
+    - [ ] [7_H](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_H)
+    - [ ] [7_I](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_I)
 
 ## AOJ-ICPC
 
