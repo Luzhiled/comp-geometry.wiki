@@ -131,4 +131,6 @@
 
 [競技プログラミングにおける幾何問題まとめ](https://www.hamayanhamayan.com/entry/2018/02/27/105814)
 
+[競技プログラミングにおける最近点対問題まとめ](https://www.hamayanhamayan.com/entry/2018/01/10/163818)
+
 [みさわさんの問題集](https://gist.github.com/MiSawa/16d5f84cf66fd2913c82)
