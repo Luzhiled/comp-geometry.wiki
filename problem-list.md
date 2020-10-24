@@ -70,15 +70,18 @@
 
 ### 900
 - [ ] [Kuru Kuru Door](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2705&lang=jp)
+- [ ] [Directional Resemblance](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1340)
 - [ ] [Secrets in Shadows](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1146&lang=jp)
 - [ ] [Twirl Around](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1151&lang=jp)
 - [ ] [Watchdog Corporation](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1177&lang=jp)
 - [ ] [Tighten Up!](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1164&lang=jp)
-- [ ] [Dog Food](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2404&lang=jp)
 - [ ] [Shore Erosion](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2154&lang=jp)
 - [ ] [Lifeguard in the Pool](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2016&lang=jp)
 - [ ] [Intelligent Circular Perfect Cleaner](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2258&lang=jp)
 - [ ] [Magical Island 2](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2203&lang=jp)
+
+### 1000
+- [ ] [Dog Food](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2404&lang=jp)
 
 ### ???
 - [ ] [Rendezvous on a Tetrahedron](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1384)
