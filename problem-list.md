@@ -21,7 +21,7 @@
     - [x] [7_F](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_F)
     - [x] [7_G](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_G)
     - [ ] [7_H](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_H)
-    - [ ] [7_I](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_I)
+    - [x] [7_I](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/7/CGL_7_I)
 
 ## AOJ-ICPC
 
