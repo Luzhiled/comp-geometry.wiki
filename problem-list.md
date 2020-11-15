@@ -147,6 +147,6 @@
 
 [みさわさんの問題集](https://gist.github.com/MiSawa/16d5f84cf66fd2913c82)
 
-[TopCoder の Tutorial](https://www.topcoder.com/community/competitive-programming/tutorials/)
+[TopCoder の Tutorial(in English)](https://www.topcoder.com/community/competitive-programming/tutorials/)
 
-[Handbook of geometry for competitiveprogrammers](https://vlecomte.github.io/cp-geo.pdf)
+[Handbook of geometry for competitiveprogrammers(in English)](https://vlecomte.github.io/cp-geo.pdf)
