@@ -16,6 +16,8 @@
 
 [Area of union of circles(in English)](https://codeforces.com/blog/entry/2111) [code(n^2 log(n) ?)](https://github.com/deeepeshthakur/UsefulCodes/blob/master/AreaOfUnionOfCircles2.cpp)
 
+[Polygon algorithms(in English)](https://codeforces.com/blog/entry/48868)
+
 [TopCoder の Tutorial(in English)](https://www.topcoder.com/community/competitive-programming/tutorials/)
 
 [Handbook of geometry for competitiveprogrammers(in English)](https://vlecomte.github.io/cp-geo.pdf)
