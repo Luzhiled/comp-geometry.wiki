@@ -1,5 +1,7 @@
 ## 問題集
 
+[problem list](https://github.com/Luzhiled/comp-geometry/wiki/problem-list)
+
 [AOJ-ICPC 幾何問題集 - うさぎ小屋](https://kimiyuki.net/writeup/algo/aoj/icpc-geometry-problems/)
 
 [競技プログラミングにおける幾何問題まとめ](https://www.hamayanhamayan.com/entry/2018/02/27/105814)
