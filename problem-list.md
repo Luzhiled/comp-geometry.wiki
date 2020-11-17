@@ -18,7 +18,7 @@
 
 ### 350
 - [x] [Railroad Conflict](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2003&lang=jp)
-- [ ] [And Then. How Many Are There?](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1175&lang=jp)
+- [x] [And Then. How Many Are There?](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1175&lang=jp)
 
 ### 400
 - [ ] [Milky Way](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2402&lang=jp)
