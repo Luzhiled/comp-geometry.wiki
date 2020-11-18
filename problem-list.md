@@ -23,7 +23,7 @@
 ### 400
 - [x] [Milky Way](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2402&lang=jp)
 - [x] [Coin Slider](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2862)
-- [ ] [ConvexCut](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2442&lang=jp)
+- [x] [ConvexCut](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2442&lang=jp)
 - [ ] [Carrot Tour](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2233&lang=jp)
 
 ### 450
