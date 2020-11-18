@@ -56,6 +56,7 @@
 - [ ] [Princess, a Strategist](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2023&lang=jp)
 
 ### 800
+- [ ] [Area Folding](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2448)
 - [ ] [MirrorLabyrinth](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2514&lang=jp)
 - [ ] [Laser Beam Reflections](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1171&lang=jp)
 - [ ] [Don't Cross the Circles!](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1198&lang=jp)
