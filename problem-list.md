@@ -50,6 +50,7 @@
 - [ ] [Snake](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2635&lang=jp)
 
 ### 700
+- [ ] [Repairing](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2454&lang=en)
 - [ ] [Earth Observation with a Mobile Robot Team](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1139&lang=jp)
 - [ ] [Gravity Point](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2626)
 - [ ] [Spotlight Movement](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2625)
