@@ -1,6 +1,6 @@
 ## yosupo judge
 - [ ] [Sort Points by Argument](https://judge.yosupo.jp/problem/sort_points_by_argument)
-- [ ] [Convex Layers](https://judge.yosupo.jp/problem/convex_layers_)
+- [ ] [Convex Layers](https://judge.yosupo.jp/problem/convex_layers)
 
 ## AOJ course
 - [ ] [CGL](https://onlinejudge.u-aizu.ac.jp/courses/library/4/CGL/all)
