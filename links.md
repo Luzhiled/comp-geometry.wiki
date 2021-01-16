@@ -1,6 +1,6 @@
 ## 問題集
 
-[problem list](https://github.com/Luzhiled/comp-geometry/wiki/problem-list)
+[problem list(この wiki のもの)](https://github.com/Luzhiled/comp-geometry/wiki/problem-list)
 
 [AOJ-ICPC 幾何問題集 - うさぎ小屋](https://kimiyuki.net/writeup/algo/aoj/icpc-geometry-problems/)
 
