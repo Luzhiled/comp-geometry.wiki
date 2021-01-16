@@ -14,7 +14,7 @@
 
 [凸包の頂点数の話 - notブログ](https://not522.hatenablog.com/entry/2016/09/24/154939)　蟻本の記載が間違っているよという話
 
-[Area of union of circles(in English)](https://codeforces.com/blog/entry/2111) [code(n^2 log(n) ?)](https://github.com/deeepeshthakur/UsefulCodes/blob/master/AreaOfUnionOfCircles2.cpp)
+[Area of union of circles(in English)](https://codeforces.com/blog/entry/2111) / [code(n^2 log(n) ?)](https://github.com/deeepeshthakur/UsefulCodes/blob/master/AreaOfUnionOfCircles2.cpp)
 
 [Polygon algorithms(in English)](https://codeforces.com/blog/entry/48868)
 
