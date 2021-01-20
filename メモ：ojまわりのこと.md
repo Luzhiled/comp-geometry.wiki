@@ -4,6 +4,10 @@
 
 `./` で `oj-verify run`
 
+local で別の config file(local.toml) を使ってテストを回す場合
+
+`oj-verify --config-file ./.verify-helper/local.toml run`
+
 ## ドキュメント生成
 
 `./` で `oj-verify docs`
