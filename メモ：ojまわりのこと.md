@@ -4,7 +4,7 @@
 
 `./` で `oj-verify run`
 
-local で別の config file(local.toml) を使ってテストを回す場合
+### local で別の config file(local.toml) を使ってテストを回す場合
 
 `oj-verify --config-file ./.verify-helper/local.toml run`
 
