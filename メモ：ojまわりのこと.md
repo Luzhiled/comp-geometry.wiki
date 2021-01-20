@@ -8,10 +8,8 @@
 
 `oj-verify --config-file ./.verify-helper/local.toml run`
 
-## ドキュメント生成
+## ローカルで生成されたドキュメントの確認
 
 `./` で `oj-verify docs`
-
-## ローカルでの生成されたドキュメントの確認
 
 `./.verify-helper/markdown` 下で `bundle exec jekyll serve` 実行、[ここ](http://localhost:4000) から確認
