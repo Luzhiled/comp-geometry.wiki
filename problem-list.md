@@ -130,10 +130,10 @@
 
 ## AtCoder
 
-- [ ] [abc157 F - Yakiniku Optimization Problem](https://atcoder.jp/contests/abc157/tasks/abc157_f)
-- [ ] [abc181 C - Collinearity](https://atcoder.jp/contests/abc181/tasks/abc181_c)
-- [ ] [abc144 D - Water Bottle](https://atcoder.jp/contests/abc144/tasks/abc144_d)
-- [ ] [abc151 F - Enclose All](https://atcoder.jp/contests/abc151/tasks/abc151_f)
+- [x] [abc157 F - Yakiniku Optimization Problem](https://atcoder.jp/contests/abc157/tasks/abc157_f)
+- [x] [abc181 C - Collinearity](https://atcoder.jp/contests/abc181/tasks/abc181_c)
+- [x] [abc144 D - Water Bottle](https://atcoder.jp/contests/abc144/tasks/abc144_d)
+- [x] [abc151 F - Enclose All](https://atcoder.jp/contests/abc151/tasks/abc151_f)
 - [ ] [agc021 B - Holes](https://atcoder.jp/contests/agc021/tasks/agc021_b)
 
 ## Voluntary Programming Contest - AOJ
