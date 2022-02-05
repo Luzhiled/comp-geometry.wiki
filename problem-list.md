@@ -61,6 +61,7 @@
 - [ ] [MirrorLabyrinth](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2514&lang=jp)
 - [ ] [Laser Beam Reflections](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1171&lang=jp)
 - [ ] [Don't Cross the Circles!](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1198&lang=jp)
+- [ ] [Cover the Polygon with Your Disk](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=1376)
 
 ### 900
 - [ ] [Kuru Kuru Door](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2705&lang=jp)
