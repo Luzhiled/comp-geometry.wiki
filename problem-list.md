@@ -33,7 +33,7 @@
 
 ### 500
 - [ ] [Wish upon a shooting star](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2586&lang=jp)
-- [ ] [Rose Garden Witch](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2310&lang=jp)
+- [ ] [Rose Garden Witch](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2310&lang=jp)　幾何かどうかは諸説あり
 - [ ] [Roads on Towns](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2334&lang=jp)
 - [ ] [Industrial Convex Pillar City](http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2827&lang=jp)
 
